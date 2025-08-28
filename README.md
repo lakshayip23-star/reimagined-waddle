@@ -1,0 +1,1 @@
+The file named dashboard.xlsx is the final dashboard created using Excel, which depicts the cancellation of bookings in a hotel by applying different cases, such as hotel area, couples, singles, families, and parking, among others. The other two files contain the data used and the pivot table created for the dashboard.
